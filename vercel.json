@@ -10,7 +10,7 @@
     "server": {
       "root": "server",
       "framework": "express",
-      "entrypoint": "dist/server/src/index.js",
+      "entrypoint": "src/index.ts",
       "buildCommand": "npm run build"
     }
   },
