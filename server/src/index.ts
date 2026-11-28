@@ -373,3 +373,5 @@ process.on('SIGINT', () => shutdown('SIGINT'));
 server.listen(PORT, () => {
   console.log(`HUNT server listening on http://localhost:${PORT}`);
 });
+
+export default app;
