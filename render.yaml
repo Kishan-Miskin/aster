@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: hunt-server
+    runtime: node
+    plan: free
+    buildCommand: npm install --workspaces --include-workspace-root && npm run build
+    startCommand: npm run start --workspace=server
+    healthCheckPath: /health
+    envVars:
+      - key: CLIENT_ORIGIN
+        sync: false
